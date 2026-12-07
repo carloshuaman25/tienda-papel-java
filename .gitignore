@@ -1,0 +1,22 @@
+# Archivos compilados
+bin/
+*.class
+
+# Bases de datos locales (se generan solas al ejecutar)
+*.db
+*.db-journal
+
+# Ejecutables exportados (se publican en "Releases", no en el código)
+*.jar
+!lib/*.jar
+
+# Metadatos del workspace de Eclipse
+.metadata/
+RemoteSystemsTempFiles/
+.recommenders/
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+*.swp
+*.log
