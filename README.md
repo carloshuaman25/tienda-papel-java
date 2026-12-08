@@ -113,6 +113,12 @@ Soy consciente de los puntos que se pueden mejorar:
 
 **Tienda 1.0** is a Java Swing desktop application that manages sales for a toilet paper store. It supports quantity-based discounts, gifts and a surprise prize, and persists data in SQLite via JDBC (models, settings, customer counter and sales). It also provides sales sessions ("jornadas") with a history view, `.txt`/`.csv` exports, and ships as a runnable JAR (Java 8+). Run it with `java -jar TiendaPapel.jar`; data is stored in `~/TiendaPapel/tienda.db`.
 
+## Licencia
+
+Distribuido bajo la licencia MIT. Consulta el archivo [LICENSE](LICENSE) para más información.
+
+El proyecto incluye el driver [sqlite-jdbc](https://github.com/xerial/sqlite-jdbc), que tiene su propia licencia.
+
 ## Autor
 
 **Carlos Antonio Huaman Pomiano** — estudiante de Ingeniería de Sistemas  
