@@ -119,6 +119,9 @@ Distribuido bajo la licencia MIT. Consulta el archivo [LICENSE](LICENSE) para m�
 
 El proyecto incluye el driver [sqlite-jdbc](https://github.com/xerial/sqlite-jdbc), que tiene su propia licencia.
 
+## Proyecto relacionado
+[Análisis de ventas de Tienda 1.0](https://github.com/carloshuaman25/tienda-ventas-analisis): flujo en Python y dashboard en Power BI sobre las ventas que exporta esta aplicación.
+
 ## Autor
 
 **Carlos Antonio Huaman Pomiano** — estudiante de Ingeniería de Sistemas  
